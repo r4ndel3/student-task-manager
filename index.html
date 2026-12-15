@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Student Task Manager</h1>
+            <p>Organize your tasks. Manage your time. Stay productive.</p>
+        </header>
+
+        <section class="add-section">
+            <h2>Add New Task</h2>
+
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Enter your task...">
+
+                <select id="priorityInput">
+                    <option value="Low">Low</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="High">High</option>
+                </select>
+
+                <button id="addTaskBtn">Add Task</button>
+            </div>
+        </section>
+
+        <section class="dashboard">
+            <h2>Dashboard</h2>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h3 id="totalTasks">0</h3>
+                    <p>Total Tasks</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="completedTasks">0</h3>
+                    <p>Completed</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="pendingTasks">0</h3>
+                    <p>Pending</p>
+                </div>
+            </div>
+
+            <div class="progress-section">
+                <div class="progress-info">
+                    <span>Overall Progress</span>
+                    <span id="progressText">0%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tasks-section">
+            <h2>My Tasks</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search tasks..."
+                class="search-input"
+            >
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pending">Pending</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <footer>
+            <p>Student Task Manager © 2026</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
